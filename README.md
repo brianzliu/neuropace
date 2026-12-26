@@ -2,7 +2,7 @@
   <img src="docs/images/readme-banner.png" alt="NeuroPace" width="600" />
 </p>
 
-<p align="center"><strong>The study tool that notices the moment a lecture loses you — and catches you back up. :)</strong></p>
+<p align="center"><strong>The study tool that notices the moment a lecture loses you — and catches you back up. </strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/HackMIT-2026-orange" alt="HackMIT 2026" />
